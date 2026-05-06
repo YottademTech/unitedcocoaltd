@@ -1,0 +1,11 @@
+# PHP files (not supported on Vercel)
+send-message.php
+
+# Backup files
+*.backup
+
+# Draft / staging pages
+newindex.html
+
+# GitHub Actions (not needed in deployment)
+.github/
